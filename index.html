@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Boscos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--forest:#163020;
+--leaf:#2d6a4f;
+--sage:#84a98c;
+--cream:#f8f5ef;
+--gold:#d4af37;
+--wood:#6f4e37;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+color:#222;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(248,245,239,.95);
+backdrop-filter:blur(15px);
+z-index:999;
+box-shadow:0 5px 25px rgba(0,0,0,.08);
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:32px;
+font-weight:800;
+color:var(--forest);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0');
+
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero-content{
+max-width:900px;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:7rem;
+line-height:.9;
+}
+
+.hero p{
+font-size:1.2rem;
+margin:25px 0;
+}
+
+.btn{
+display:inline-block;
+padding:16px 40px;
+background:var(--gold);
+color:black;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+}
+
+section{
+padding:110px 8%;
+}
+
+.title{
+font-family:'Playfair Display',serif;
+font-size:4rem;
+text-align:center;
+margin-bottom:60px;
+color:var(--forest);
+}
+
+.forest-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.forest-card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.forest-card h3{
+color:var(--leaf);
+margin-bottom:15px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+gap:25px;
+}
+
+.menu-card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+border-top:5px solid var(--leaf);
+}
+
+.menu-card h3{
+color:var(--forest);
+margin-bottom:20px;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #eee;
+}
+
+.contact{
+background:var(--forest);
+color:white;
+padding:70px;
+border-radius:30px;
+text-align:center;
+}
+
+.contact h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.title{
+font-size:2.5rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🌲 Boscos
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+BOSCOS
+</h1>
+
+<p>
+Rooted In Nature • Crafted With Passion
+</p>
+
+<a href="#menu" class="btn">
+Explore Menu
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">
+🌿 FOREST ATRIUM
+</h2>
+
+<div class="forest-grid">
+
+<div class="forest-card">
+<h3>🍕 Woodfire Oven</h3>
+<p>Authentic pizzas baked with premium ingredients.</p>
+</div>
+
+<div class="forest-card">
+<h3>🍝 Italian Greenhouse</h3>
+<p>Pastas, risottos and continental favourites.</p>
+</div>
+
+<div class="forest-card">
+<h3>🥩 Grill House</h3>
+<p>Signature grilled platters and chef specials.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+📸 BOTANICAL GALLERY
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9">
+
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2 class="title">
+🍽 BOTANICAL KITCHEN
+</h2>
+
+<div class="menu-grid">
+<div class="menu-card">
+
+<h3>🍲 Soup Studio</h3>
+
+<div class="item"><span>Tomato Basil Soup</span><span>₹220</span></div>
+<div class="item"><span>Cream of Mushroom Soup</span><span>₹240</span></div>
+<div class="item"><span>Sweet Corn Soup</span><span>₹220</span></div>
+<div class="item"><span>Hot & Sour Soup</span><span>₹240</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🥗 Fresh Harvest</h3>
+
+<div class="item"><span>Caesar Salad</span><span>₹320</span></div>
+<div class="item"><span>Greek Salad</span><span>₹340</span></div>
+<div class="item"><span>Garden Salad</span><span>₹280</span></div>
+<div class="item"><span>Fresh Veg Salad</span><span>₹260</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍕 Woodfire Oven</h3>
+
+<div class="item"><span>Margherita Pizza</span><span>₹420</span></div>
+<div class="item"><span>Farmhouse Pizza</span><span>₹480</span></div>
+<div class="item"><span>Veggie Supreme Pizza</span><span>₹520</span></div>
+<div class="item"><span>Four Cheese Pizza</span><span>₹560</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍝 Italian Greenhouse</h3>
+
+<div class="item"><span>Arrabbiata Pasta</span><span>₹420</span></div>
+<div class="item"><span>Alfredo Pasta</span><span>₹450</span></div>
+<div class="item"><span>Penne Primavera</span><span>₹440</span></div>
+<div class="item"><span>Lasagna</span><span>₹520</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍤 Seafood Cove</h3>
+
+<div class="item"><span>Grilled Fish</span><span>₹640</span></div>
+<div class="item"><span>Fish Fingers</span><span>₹520</span></div>
+<div class="item"><span>Fish & Chips</span><span>₹580</span></div>
+<div class="item"><span>Lemon Butter Fish</span><span>₹680</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🥩 Grill House</h3>
+
+<div class="item"><span>Chicken Steak</span><span>₹620</span></div>
+<div class="item"><span>Grilled Chicken</span><span>₹580</span></div>
+<div class="item"><span>BBQ Platter</span><span>₹720</span></div>
+<div class="item"><span>Mixed Grill</span><span>₹850</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍔 Large Plates</h3>
+
+<div class="item"><span>Classic Burger</span><span>₹390</span></div>
+<div class="item"><span>Cheese Burger</span><span>₹430</span></div>
+<div class="item"><span>Club Sandwich</span><span>₹360</span></div>
+<div class="item"><span>Chicken Sandwich</span><span>₹390</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍰 Dessert Garden</h3>
+
+<div class="item"><span>Tiramisu</span><span>₹320</span></div>
+<div class="item"><span>Chocolate Brownie</span><span>₹280</span></div>
+<div class="item"><span>Cheesecake</span><span>₹340</span></div>
+<div class="item"><span>Ice Cream Sundae</span><span>₹260</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact">
+
+<h2>
+📍 BOSCOS ESTATE
+</h2>
+
+<p>
+4th Floor, DB Mall,<br>
+Zone-I, Maharana Pratap Nagar,<br>
+Bhopal, Madhya Pradesh 462011
+</p>
+
+<br>
+
+<p>
+📞 +91 93022 52025
+</p>
+
+<br>
+
+<a href="https://wa.me/919302252025" class="btn">
+Reserve A Table
+</a>
+
+</div>
+
+</section>
+
+<footer style="
+padding:30px;
+text-align:center;
+background:#111;
+color:#bbb;
+">
+
+🌲 Boscos • The Forest Conservatory
+
+</footer>
+
+<a
+href="https://wa.me/919302252025"
+target="_blank"
+style="
+position:fixed;
+right:20px;
+bottom:20px;
+width:70px;
+height:70px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+color:white;
+text-decoration:none;
+box-shadow:0 0 25px #25D366;
+z-index:999;
+">
+
+💬
+
+</a>
+
+</body>
+</html>
